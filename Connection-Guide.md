@@ -2,11 +2,13 @@
 
 2. On your smartphone or laptop, connect to the WIFI network named "AirU-xxxx" where "xxxx" corresponds to the last 4 characters of the device mac address. 
 
-
+![AirU network in WIFI network list on Macbook](https://github.com/aqandu/airu-v2-fw/blob/master/img/networks.png)
 
 3. Open a web browser and type the following web address into the address bar:
 `http://192.168.4.1`
 You'll be presented with the following screen:
+
+![](https://github.com/aqandu/airu-v2-fw/blob/master/img/networks.png)
 
 If the page does not load please ensure your WIFI is connected to "AirU-xxxx" and clear your cache or try a different browser. 
 
@@ -16,7 +18,11 @@ If you still do not see your WIFI network appear after 30 seconds, there may be 
 
 5. After you click on the desired WIFI network you will be prompted to enter your WIFI password. If you are connecting to an open, public network with no password, do not type anything into the password field, or it will not connect. After you enter the password, you may check that it is correct by checking the "Show Password" box, and when you are confident, click "Join".
 
+![](https://github.com/aqandu/airu-v2-fw/blob/master/img/password.png)
+
 6. A page will appear informing you to wait. This page can give mixed results, so watch your AirU while this screen is active. If you DO NOT see a red LED, it means the AirU has internet access. After connecting to your WIFI network, you may now change the WIFI network on your smartphone or laptop back to your desired network. Please note that you will not have internet access while you are connected to the "AirU-xxxx" network. 
+
+![](https://github.com/aqandu/airu-v2-fw/blob/master/img/conn-wait.png)
 
 ## Troubleshooting
 ### Connecting to WIFI Networks with a Captive Portal
