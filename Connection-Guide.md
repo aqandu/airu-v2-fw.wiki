@@ -2,7 +2,7 @@
 
 2. On your smartphone or laptop, connect to the WIFI network named "AirU-xxxx" where "xxxx" corresponds to the last 4 characters of the device mac address. 
 
-![AirU network in WIFI network list on Macbook](https://github.com/aqandu/airu-v2-fw/blob/master/img/networks.png)
+![AirU network in WIFI network list on Macbook](https://github.com/aqandu/airu-v2-fw/blob/master/img/ssid.png)
 
 3. Open a web browser and type the following web address into the address bar:
 `http://192.168.4.1`
